@@ -109,7 +109,7 @@ configurations {
 }
 
 dependencies {
-    implementation name: 'ElysiumAPI-1.21.1-2.0.0-BETA.7'
+    implementation name: 'ElysiumAPI-1.21.1-2.0.1'
     jarJar(implementation("team.lodestar.lodestone:lodestone")) {
         version {
             prefer lodestone_version
